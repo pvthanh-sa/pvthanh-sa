@@ -8,13 +8,13 @@ Designing secure, scalable AWS architectures with a focus on **hybrid cloud**, *
 
 ## 🛠 Stack
 
-| Domain | Tools |
-| --- | --- |
-| **Cloud & IaC** | AWS · Terraform · CloudFormation · AWS CDK · Ansible |
-| **Containers** | Docker · Kubernetes · Helm · ECS · EKS · Fargate |
-| **CI/CD & GitOps** | GitHub Actions · ArgoCD · Jenkins · GitLab CI |
-| **Observability** | Prometheus · Grafana · ELK · CloudWatch |
-| **Systems** | Linux · Bash · Python · Shell |
+| Domain             | Tools                                                |
+| ------------------ | ---------------------------------------------------- |
+| **Cloud & IaC**    | AWS · Terraform · CloudFormation · AWS CDK · Ansible |
+| **Containers**     | Docker · Kubernetes · Helm · ECS · EKS · Fargate     |
+| **CI/CD & GitOps** | GitHub Actions · ArgoCD · Jenkins · GitLab CI        |
+| **Observability**  | Prometheus · Grafana · ELK · CloudWatch              |
+| **Systems**        | Linux · Bash · Python · Shell                        |
 
 ## 📜 Certification
 
@@ -33,7 +33,7 @@ Issued by Amazon Web Services · 2024
 
 - 🔗 **Portfolio** · [thanhpham.site](https://thanhpham.site)
 - 💼 **LinkedIn** · [phamvanthanh-sa-aws](https://www.linkedin.com/in/phamvanthanh-sa-aws)
-- ✉️ **Email** · phamvanthanh.aws@gmail.com
+- ✉️ **Email** · robertthanh1107@gmail.com
 
 ---
 
